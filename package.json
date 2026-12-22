@@ -1,0 +1,7 @@
+{
+  "name": "bnb-workshop",
+  "private": true,
+  "scripts": {
+    "deck": "node --watch-path=deck/server.mjs --watch-path=.env deck/server.mjs"
+  }
+}

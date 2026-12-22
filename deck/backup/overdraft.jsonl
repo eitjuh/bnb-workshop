@@ -1,0 +1,11 @@
+{"t":450,"line":"No files changed, compilation skipped"}
+{"t":501,"line":"Ran 1 test for test/ConfidentialHackUSD.t.sol:ConfidentialHackUSDTest"}
+{"t":501,"line":"[PASS] test_transferAboveBalanceMovesZero() (gas: 649516)"}
+{"t":501,"line":"Logs:"}
+{"t":501,"line":"  Alice has 1,000 cHUSD. She tries to send Bob 5,000 (encrypted)."}
+{"t":501,"line":"  No revert: a revert would tell everyone her balance is under 5,000."}
+{"t":501,"line":"  Alice decrypts her balance (cHUSD): 1000"}
+{"t":501,"line":"  Bob decrypts his balance (cHUSD):   0"}
+{"t":501,"line":"  FHE.select moved an encrypted 0. Only Alice and Bob can tell."}
+{"t":501,"line":"Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 26.13ms (12.41ms CPU time)"}
+{"t":501,"line":"Ran 1 test suite in 31.62ms (26.13ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)"}

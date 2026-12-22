@@ -1,0 +1,6 @@
+{"t":790,"line":"▸ Trying \"math not magic\" on https://testnet.bscscan.com/address/0x6f6670ebd5f6ebfb2c94f7b8e56ef5c7e7391ca5"}
+{"t":11006,"line":"  ✓ Guess encrypted on this machine: 0x95ce557b77eb9637…"}
+{"t":11093,"line":"  Tx: https://testnet.bscscan.com/tx/0xe4e098171f5eb171b78de285181e217e39c255e69fb54750ec10dfad46b81a9e"}
+{"t":35399,"line":"  ✓ Mined. The contract compared it to the password, both encrypted"}
+{"t":40070,"line":"  🔓 CRACKED! The vault's cHUSD is now yours"}
+{"t":40070,"line":"  Only you can decrypt this result. Everyone else sees a handle."}

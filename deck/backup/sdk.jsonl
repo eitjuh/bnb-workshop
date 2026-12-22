@@ -1,0 +1,18 @@
+{"t":625,"line":"▸ STEP 1 · Set up the Zama SDK for BNB Smart Chain testnet"}
+{"t":635,"line":"  Alice (sender):    0x066931A63774a135a5a449D042bc77Cb697958D1"}
+{"t":636,"line":"  Bob (fresh wallet): 0xF564189B93fae37251E90F34624BcE645135A090"}
+{"t":636,"line":"  cHUSD (ERC-7984):  https://testnet.bscscan.com/address/0xd0c762fe50a5c40144edbfd74096ba2affa5e020"}
+{"t":767,"line":"  Alice public hUSD: 10000 hUSD  ← anyone can read this"}
+{"t":768,"line":"▸ STEP 2 · Shield 1000 hUSD into confidential cHUSD"}
+{"t":1026,"line":"  Approve: https://testnet.bscscan.com/tx/0x76a2c0b8b5ddc94a1f1d647edd8ffc8b6070bdde55c632e51df455e301b45075"}
+{"t":5235,"line":"  Shield : https://testnet.bscscan.com/tx/0xe5d06de2f52adaaa0040ba7b4683f096464b0697db9ee3614fa306dd8425a927"}
+{"t":25479,"line":"  ✓ Shielded in tx 0xe5d06de2…"}
+{"t":25479,"line":"▸ STEP 3 · Send 250 cHUSD to Bob, amount encrypted on this machine"}
+{"t":34500,"line":"  ✓ Amount encrypted locally (FHE), proof attached"}
+{"t":34576,"line":"  Transfer: https://testnet.bscscan.com/tx/0xd646079ca47913299e44ea2510a746f07a8f21ec7304f1013e88235bb13528ec"}
+{"t":38749,"line":"  On-chain, Bob's balance is only a handle: 0x39965798e06aac2a…"}
+{"t":38749,"line":"  → Open the transfer on BscScan: no amount anywhere."}
+{"t":38749,"line":"▸ STEP 4 · Decrypt: each owner reads only their own balance"}
+{"t":41206,"line":"  Alice decrypts her balance: 750 cHUSD"}
+{"t":43505,"line":"  Bob decrypts his balance:   250 cHUSD"}
+{"t":43505,"line":"✓ DONE · encrypted DeFi on BNB Smart Chain testnet"}

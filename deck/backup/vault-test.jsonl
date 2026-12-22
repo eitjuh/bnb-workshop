@@ -1,0 +1,10 @@
+{"t":285,"line":"No files changed, compilation skipped"}
+{"t":383,"line":"Ran 6 tests for test/CrackTheVault.t.sol:CrackTheVaultTest"}
+{"t":384,"line":"[PASS] test_binarySearchCracksItInTenGuesses() (gas: 5601795)"}
+{"t":384,"line":"[PASS] test_bobCannotReadAliceHint() (gas: 911345)"}
+{"t":384,"line":"[PASS] test_hintSaysGoLower() (gas: 910962)"}
+{"t":384,"line":"[PASS] test_rightGuessTakesTheVault() (gas: 917598)"}
+{"t":384,"line":"[PASS] test_secondWinnerGetsNothing() (gas: 1747404)"}
+{"t":384,"line":"[PASS] test_wrongGuessGivesHintAndNoPrize() (gas: 915544)"}
+{"t":384,"line":"Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 73.40ms (175.24ms CPU time)"}
+{"t":384,"line":"Ran 1 test suite in 80.82ms (73.40ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)"}

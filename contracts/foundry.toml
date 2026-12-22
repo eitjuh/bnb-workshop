@@ -1,0 +1,10 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+libs = []
+solc_version = "0.8.28"
+evm_version = "cancun"
+
+[rpc_endpoints]
+bsc_testnet = "${BSC_TESTNET_RPC_URL}"

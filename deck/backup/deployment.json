@@ -1,0 +1,40 @@
+{
+  "chainId": 97,
+  "at": "2026-12-22T10:25:19.926Z",
+  "deployer": "0x066931a63774a135a5a449d042bc77cb697958d1",
+  "hUSD": "0x27539d9cd1a59a18d4b6074e83146bd27942f279",
+  "cHUSD": "0xd0eaf62ff8581a90db2f6b7b7708b011162b4e0b",
+  "txs": [
+    {
+      "name": "HackUSD",
+      "hash": "0x17580de5da6deff0d4eaf057a8e5198909a225018116f63050525e20d2df7f3d"
+    },
+    {
+      "name": "ConfidentialHackUSD",
+      "hash": "0x5f24c1dffd897e261216195b0aef7c01605cba156d94bf264894948973a41026"
+    },
+    {
+      "name": "HackUSD",
+      "hash": "0xb48210869bd72eca6af1fed37186a6727261e318914534b4381438b0ea03981a"
+    }
+  ],
+  "vault": "0x6f6670ebd5f6ebfb2c94f7b8e56ef5c7e7391ca5",
+  "vaultTxs": [
+    {
+      "name": "CrackTheVault",
+      "hash": "0xa7c4b08da54ee444f0f4c56f5ecf45c6ec901a1e598dff8a315c93a1a2d90e4d"
+    },
+    {
+      "name": "mint(address,uint256)",
+      "hash": "0x6645c57ff2b63384e58dd61844dad5086970c37c886cc438d95f19402266024c"
+    },
+    {
+      "name": "approve(address,uint256)",
+      "hash": "0x7ec9107fb107631db3fe94305a1528d9a0cd5aaf3b569d06fff6fcdeed94af94"
+    },
+    {
+      "name": "wrap(address,uint256)",
+      "hash": "0x6ae2925d3c8830b464c11f52472803da989a3f9bcfee3fd3cf6d5a25a9f5ba79"
+    }
+  ]
+}

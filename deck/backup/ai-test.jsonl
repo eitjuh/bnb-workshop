@@ -1,0 +1,12 @@
+{"t":1138,"line":"Compiling 2 files with Solc 0.8.28"}
+{"t":2433,"line":"Solc 0.8.28 finished in 1.29s"}
+{"t":2439,"line":"Compiler run successful!"}
+{"t":2493,"line":"Ran 6 tests for test/ConfidentialPayroll.t.sol:ConfidentialPayrollTest"}
+{"t":2493,"line":"[PASS] test_employerAndEmployeeCanReadSalary() (gas: 414518)"}
+{"t":2493,"line":"[PASS] test_onlyOwner() (gas: 15009)"}
+{"t":2493,"line":"[PASS] test_otherEmployeeCannotReadSalary() (gas: 413879)"}
+{"t":2493,"line":"[PASS] test_payAllPaysEachSalary() (gas: 1550084)"}
+{"t":2493,"line":"[PASS] test_underfundedPaymentMovesZero() (gas: 820057)"}
+{"t":2493,"line":"[PASS] test_updateSalaryKeepsOneEntry() (gas: 722090)"}
+{"t":2493,"line":"Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 28.22ms (67.15ms CPU time)"}
+{"t":2493,"line":"Ran 1 test suite in 33.24ms (28.22ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)"}

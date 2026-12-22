@@ -1,0 +1,9 @@
+{"t":49,"line":"▸ STEP 1 · A naive vault: string private password"}
+{"t":187,"line":"$ cast storage <NaiveVault> 0"}
+{"t":187,"line":"0x6f70656e20736573616d65000000000000000000000000000000000000000016"}
+{"t":187,"line":"Decoded as text: open sesame"}
+{"t":187,"line":"✗ Anyone can read it. No hacking needed."}
+{"t":223,"line":"▸ STEP 2 · Our CrackTheVault on BNB Smart Chain testnet"}
+{"t":223,"line":"$ cast storage 0x13dbc5432889acaa276561121951f726fa17d344 0"}
+{"t":415,"line":"0x694d43fac72f07760f2a7b8b2daeb0207f4a18aef30000000000000000610800"}
+{"t":418,"line":"✓ Only a handle: a pointer to a ciphertext. Nothing in it decodes to the password."}

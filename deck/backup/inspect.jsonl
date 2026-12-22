@@ -1,0 +1,22 @@
+{"t":43,"line":"$ forge build"}
+{"t":348,"line":"No files changed, compilation skipped"}
+{"t":348,"line":"$ forge inspect ConfidentialHackUSD abi"}
+{"t":410,"line":"▸ 31 functions from 6 lines of code"}
+{"t":410,"line":"  Transactions:"}
+{"t":410,"line":"    confidentialTransfer(address, euint64)"}
+{"t":410,"line":"    confidentialTransfer(address, externalEuint64, bytes)"}
+{"t":410,"line":"    confidentialTransferAndCall(address, euint64, bytes)"}
+{"t":410,"line":"    confidentialTransferAndCall(address, externalEuint64, bytes, bytes)"}
+{"t":410,"line":"    confidentialTransferFrom(address, address, euint64)"}
+{"t":410,"line":"    confidentialTransferFrom(address, address, externalEuint64, bytes)"}
+{"t":410,"line":"    confidentialTransferFromAndCall(address, address, euint64, bytes)"}
+{"t":410,"line":"    confidentialTransferFromAndCall(address, address, externalEuint64, bytes, bytes)"}
+{"t":410,"line":"    discloseEncryptedAmount(euint64, uint64, bytes)"}
+{"t":410,"line":"    finalizeUnwrap(bytes32, uint64, bytes)"}
+{"t":410,"line":"    onTransferReceived(address, address, uint256, bytes)"}
+{"t":410,"line":"    requestDiscloseEncryptedAmount(euint64)"}
+{"t":410,"line":"    setOperator(address, uint48)"}
+{"t":410,"line":"    unwrap(address, address, euint64)"}
+{"t":410,"line":"    unwrap(address, address, externalEuint64, bytes)"}
+{"t":410,"line":"    wrap(address, uint256)"}
+{"t":410,"line":"  Reads: confidentialBalanceOf, confidentialProtocolId, confidentialTotalSupply, contractURI, decimals, inferredTotalSupply, isOperator, maxTotalSupply, name, rate, supportsInterface, symbol, underlying, unwrapAmount, unwrapRequester"}

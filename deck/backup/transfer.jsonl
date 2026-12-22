@@ -1,0 +1,10 @@
+{"t":295,"line":"No files changed, compilation skipped"}
+{"t":339,"line":"Ran 1 test for test/ConfidentialHackUSD.t.sol:ConfidentialHackUSDTest"}
+{"t":339,"line":"[PASS] test_confidentialTransfer() (gas: 648646)"}
+{"t":339,"line":"Logs:"}
+{"t":339,"line":"  Alice has 1,000 cHUSD. She sends Bob 250 (encrypted)."}
+{"t":339,"line":"  On-chain, the amount and both balances are only handles."}
+{"t":339,"line":"  Alice decrypts her balance (cHUSD): 750"}
+{"t":339,"line":"  Bob decrypts his balance (cHUSD):   250"}
+{"t":339,"line":"Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 24.05ms (11.59ms CPU time)"}
+{"t":339,"line":"Ran 1 test suite in 29.04ms (24.05ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)"}

@@ -1,0 +1,22 @@
+{"t":427,"line":"No files changed, compilation skipped"}
+{"t":540,"line":"Warning: Detected artifacts built from source files that no longer exist. Run `forge clean` to make sure builds are in sync with project files."}
+{"t":540,"line":" - src/ConfidentialPayroll.sol"}
+{"t":540,"line":" - test/ConfidentialPayroll.t.sol"}
+{"t":1645,"line":"Script ran successfully."}
+{"t":1645,"line":"== Logs =="}
+{"t":1645,"line":"  Deployer: 0x066931A63774a135a5a449D042bc77Cb697958D1"}
+{"t":1645,"line":"  Chain id: 97"}
+{"t":1645,"line":"  hUSD  (ERC-20):    0x27539D9cD1a59a18D4B6074E83146bD27942F279"}
+{"t":1645,"line":"  cHUSD (ERC-7984):  0xd0eaf62ff8581A90db2F6b7B7708B011162B4E0b"}
+{"t":1646,"line":"  Minted 10,000 hUSD to deployer"}
+{"t":1647,"line":"## Setting up 1 EVM."}
+{"t":1954,"line":"=========================="}
+{"t":1954,"line":"Chain 97"}
+{"t":1954,"line":"Estimated gas price: 1 gwei"}
+{"t":1954,"line":"Estimated total gas used for script: 6722779"}
+{"t":1954,"line":"Estimated amount required: 0.006722779 BNB"}
+{"t":1954,"line":"=========================="}
+{"t":7903,"line":"=========================="}
+{"t":7903,"line":"ONCHAIN EXECUTION COMPLETE & SUCCESSFUL."}
+{"t":7910,"line":"Transactions saved to: broadcast/Deploy.s.sol/97/run-latest.json"}
+{"t":7910,"line":"Sensitive values saved to: cache/Deploy.s.sol/97/run-latest.json"}

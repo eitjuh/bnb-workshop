@@ -1,0 +1,23 @@
+{"t":426,"line":"No files changed, compilation skipped"}
+{"t":534,"line":"Warning: Detected artifacts built from source files that no longer exist. Run `forge clean` to make sure builds are in sync with project files."}
+{"t":534,"line":" - test/ConfidentialPayroll.t.sol"}
+{"t":534,"line":" - src/ConfidentialPayroll.sol"}
+{"t":2772,"line":"Script ran successfully."}
+{"t":2772,"line":"== Logs =="}
+{"t":2773,"line":"  CrackTheVault: 0x6F6670ebD5F6EBFB2C94F7B8E56ef5c7E7391CA5"}
+{"t":2773,"line":"  Prize: 100 cHUSD, amount now encrypted inside the vault"}
+{"t":2774,"line":"## Setting up 1 EVM."}
+{"t":3231,"line":"=========================="}
+{"t":3231,"line":"Chain 97"}
+{"t":3231,"line":"Estimated gas price: 1 gwei"}
+{"t":3231,"line":"Estimated total gas used for script: 2358823"}
+{"t":3231,"line":"Estimated amount required: 0.002358823 BNB"}
+{"t":3231,"line":"=========================="}
+{"t":12870,"line":"=========================="}
+{"t":12870,"line":"ONCHAIN EXECUTION COMPLETE & SUCCESSFUL."}
+{"t":12879,"line":"Transactions saved to: broadcast/DeployVault.s.sol/97/run-latest.json"}
+{"t":12879,"line":"Sensitive values saved to: cache/DeployVault.s.sol/97/run-latest.json"}
+{"t":13714,"line":"▸ Setting the password of https://testnet.bscscan.com/address/0x6f6670ebd5f6ebfb2c94f7b8e56ef5c7e7391ca5"}
+{"t":32606,"line":"  ✓ Password encrypted on this machine: 0xc2b1c0a8967e2063…"}
+{"t":36820,"line":"  ✓ Password set · https://testnet.bscscan.com/tx/0x92606d9e7bf968519ed6515e9fef05995ace84a2b9b0b7a8a60a98949b60a16a"}
+{"t":36821,"line":"  On-chain it's a handle. Nobody can decrypt it, not even the owner's wallet."}
